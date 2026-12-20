@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/output.css" />
+  </head>
+  <body>
+    <div class="  mx-20 md:mx-4 lg:mx-20">
+      <header class="md:flex justify-between py-4 items-center lg:justify-between">
+        <div
+          class="flex gap-1.5 font-sans font-semibold items-center text-textcolor"
+        >
+          <img src="assets/imgs/Background.svg" />
+          <p>OpSale</p>
+        </div>
+        <button class="font-sans py-[13px] px-[16px] font-medium btn">
+          Preview Step 2:Choose POS
+        </button>
+      </header>
+    </div>
+    <section class="py-10 flex flex-col items-center bg-bgc h-full">
+      <div
+        class="flex flex-col bg-white items-center px-8 py-8 gap-1 w-full max-w-110 rounded-[14px]"
+      >
+        <img class="w-12 h-[12]" src="assets/imgs/white-logo.svg" />
+        <p class="font-sans font-bold text-4xl">Welcome back</p>
+        <p class="font-sans font-regular text-slate-600">
+          Sign in to open your cash register
+        </p>
+        <div class="flex flex-col w-full gap-4">
+          <label class="w-full self-start ">Email</label>
+          <input
+            class="btn py-3 px-4 self-start w-full "
+            type="text"
+            id="email"
+            name="email"
+            placeholder="enter your email"
+            required
+          />
+          <div class="flex justify-between">
+            <label>Password</label>
+            <a class="text-primary">Forgot Password?</a>
+          </div>
+          <div class="relative">
+            <input
+              class="btn py-3 px-4 self-start w-full -ml-0.75"
+              type="text"
+              id="email"
+              name="email"
+              placeholder="Enter your Password"
+              required
+            />
+            <img
+              src="assets/imgs/PasswordEye.svg"
+              class="absolute right-4 top-1/2 -translate-y-1/2 cursor-pointer"
+              alt="Show password"
+            />
+          </div>
+          <button class="text-white bg-primary border w-full py-3 px-4 rounded-xl">Sign In</button>
+        </div>
+      </div>
+      
+    </section>
+  </body>
+</html>
